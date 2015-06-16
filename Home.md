@@ -1,7 +1,4 @@
- 
-P2P Social CRM Project
-
-Hi everyone - thanks for joining this community.  
+ P2P Social CRM Project
 
 I have a very specific idea for an "interest based" social CRM.   I came across this idea while writing some blog posts for a customer about WebRTC.  This is a technology embedded into web browsers and allows for real-time audio, video and data transmission between web browsers without going though any central servers.
 
