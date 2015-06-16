@@ -1,5 +1,3 @@
-Note:  This is a post I mad on the Google+ community last summer - I will be transferring that stuff over here.
-----
 Functions of a CRM.  This came up in a discussion on the brainstorming document, so I thought I would share this post written by my associate Paul Maplesden.   The argument was made that CRMs by definition are only for "teams" and must contain functions for things like "invoicing".   
 
 That kind of definition comes from looking at the market and assuming that what is out there defines the way things should work.  In truth, a good CRM needs to perform just a few basic functions.
